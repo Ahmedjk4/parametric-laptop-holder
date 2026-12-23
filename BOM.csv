@@ -1,0 +1,12 @@
+﻿Part Name,STEP File,Quantity,Key Dimensions (mm),Unit,Recommended Material,Solid CAD Mass per Part (g),Benchmark Rate (USD/g),Est. Unit Price (USD),Est. Line Total (USD),Price Source
+Laptop cradle (side 1),the resting part.STEP,1,51.37 x 128.79 x 197.37,pcs,PLA,153.4,0.05,7.67,7.67,https://printlegion.hackclub.com/docs/printers
+Laptop cradle (side 2),the resting part2.STEP,1,60.44 x 128.57 x 196.51,pcs,PLA,153.55,0.05,7.68,7.68,https://printlegion.hackclub.com/docs/printers
+Folding link 1,Folding mechanism 1.STEP,1,263.48 x 89.46 x 177.46,pcs,PLA,74.49,0.05,3.72,3.72,https://printlegion.hackclub.com/docs/printers
+Folding link 2,Folding mechanism 2.STEP,1,269.15 x 111.77 x 135.58,pcs,PLA,81.26,0.05,4.06,4.06,https://printlegion.hackclub.com/docs/printers
+Adjustment bracket,Parametric selection part.STEP,2,63.02 x 49.06 x 220.97,pcs,PLA,157.42,0.05,7.87,15.74,https://printlegion.hackclub.com/docs/printers
+Support component,The part.STEP,2,40.60 x 105.42 x 13.74,pcs,PLA,31.54,0.05,1.58,3.16,https://printlegion.hackclub.com/docs/printers
+Fixing bolt,bolt.STEP,2,12.33 x 21.80 x 18.05,pcs,PLA,0.42,0.05,0.02,0.04,https://printlegion.hackclub.com/docs/printers
+Fixing bolt 2,bolt  2.STEP,2,16.67 x 30.46 x 26.11,pcs,PLA,0.79,0.05,0.04,0.08,https://printlegion.hackclub.com/docs/printers
+Fixing bolt 3,bolt 3.STEP,4,25.79 x 11.39 x 9.51,pcs,PLA,0.39,0.05,0.02,0.08,https://printlegion.hackclub.com/docs/printers
+Central pivot bolt,bolt central fold.STEP,1,30.04 x 26.53 x 28.92,pcs,PLA,2.29,0.05,0.11,0.11,https://printlegion.hackclub.com/docs/printers
+TOTAL,,,,,,,,,42.34,
